@@ -1,0 +1,3816 @@
+{
+  "nodes": [
+    {
+      "id": "8dec01e2",
+      "type": "account",
+      "label": "Account 8dec01e2",
+      "fraud_count": 18,
+      "total_txns": 38,
+      "risk": 45.0
+    },
+    {
+      "id": "MRC-57209",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-79577",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-91031",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-10151",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-99802",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-33496",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-31569",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-87124",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-23258",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-82599",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-28712",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-20370",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-83032",
+      "type": "merchant",
+      "label": "Healthcare",
+      "category": "Healthcare"
+    },
+    {
+      "id": "MRC-14942",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-80522",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-18159",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-75674",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-77279",
+      "type": "merchant",
+      "label": "Grocery",
+      "category": "Grocery"
+    },
+    {
+      "id": "beb84382",
+      "type": "account",
+      "label": "Account beb84382",
+      "fraud_count": 15,
+      "total_txns": 38,
+      "risk": 45.0
+    },
+    {
+      "id": "MRC-15941",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-85756",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-75610",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-72565",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-91190",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-72210",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-45884",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-16653",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-68409",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-87022",
+      "type": "merchant",
+      "label": "Restaurant",
+      "category": "Restaurant"
+    },
+    {
+      "id": "MRC-53566",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-28585",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-16233",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-66395",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-25489",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "1802a977",
+      "type": "account",
+      "label": "Account 1802a977",
+      "fraud_count": 15,
+      "total_txns": 32,
+      "risk": 35.0
+    },
+    {
+      "id": "MRC-14713",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-33579",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-40326",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-53735",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-67846",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-99239",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-40546",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-18188",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-30239",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-37766",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-17344",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-99462",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-69694",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-92820",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-18783",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "32ad668c",
+      "type": "account",
+      "label": "Account 32ad668c",
+      "fraud_count": 15,
+      "total_txns": 32,
+      "risk": 60.0
+    },
+    {
+      "id": "MRC-73471",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-57852",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-24321",
+      "type": "merchant",
+      "label": "Gas Station",
+      "category": "Gas Station"
+    },
+    {
+      "id": "MRC-57445",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-83842",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-79015",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-45463",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-27153",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-79622",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-12734",
+      "type": "merchant",
+      "label": "Gas Station",
+      "category": "Gas Station"
+    },
+    {
+      "id": "MRC-18985",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-79419",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-92307",
+      "type": "merchant",
+      "label": "Travel",
+      "category": "Travel"
+    },
+    {
+      "id": "MRC-48585",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-82702",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "c3bfb5d9",
+      "type": "account",
+      "label": "Account c3bfb5d9",
+      "fraud_count": 15,
+      "total_txns": 36,
+      "risk": 35.0
+    },
+    {
+      "id": "MRC-92540",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-91468",
+      "type": "merchant",
+      "label": "Gas Station",
+      "category": "Gas Station"
+    },
+    {
+      "id": "MRC-19164",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-93003",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-84356",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-65634",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-44907",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-46823",
+      "type": "merchant",
+      "label": "Travel",
+      "category": "Travel"
+    },
+    {
+      "id": "MRC-41279",
+      "type": "merchant",
+      "label": "Grocery",
+      "category": "Grocery"
+    },
+    {
+      "id": "MRC-11282",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-42791",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-75981",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-29340",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-19552",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-26732",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "dd4840c4",
+      "type": "account",
+      "label": "Account dd4840c4",
+      "fraud_count": 14,
+      "total_txns": 30,
+      "risk": 45.0
+    },
+    {
+      "id": "MRC-38065",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-94144",
+      "type": "merchant",
+      "label": "Gas Station",
+      "category": "Gas Station"
+    },
+    {
+      "id": "MRC-41987",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-62630",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-53940",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-41400",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-28998",
+      "type": "merchant",
+      "label": "Restaurant",
+      "category": "Restaurant"
+    },
+    {
+      "id": "MRC-73223",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-32174",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-62772",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-13125",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-92505",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-42262",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-38112",
+      "type": "merchant",
+      "label": "Gas Station",
+      "category": "Gas Station"
+    },
+    {
+      "id": "1be4986f",
+      "type": "account",
+      "label": "Account 1be4986f",
+      "fraud_count": 13,
+      "total_txns": 32,
+      "risk": 35.0
+    },
+    {
+      "id": "MRC-85296",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-66307",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-31894",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-75256",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-42375",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-25231",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-15256",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-35700",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-24410",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-80313",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-74676",
+      "type": "merchant",
+      "label": "Entertainment",
+      "category": "Entertainment"
+    },
+    {
+      "id": "MRC-24285",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-87350",
+      "type": "merchant",
+      "label": "Entertainment",
+      "category": "Entertainment"
+    },
+    {
+      "id": "89d67899",
+      "type": "account",
+      "label": "Account 89d67899",
+      "fraud_count": 13,
+      "total_txns": 32,
+      "risk": 45.0
+    },
+    {
+      "id": "MRC-44334",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-63592",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-86328",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-92093",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-87558",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-12642",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-90722",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-86883",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-59617",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-45010",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-11978",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-50474",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-77770",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "34234638",
+      "type": "account",
+      "label": "Account 34234638",
+      "fraud_count": 13,
+      "total_txns": 33,
+      "risk": 45.0
+    },
+    {
+      "id": "MRC-41189",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-97512",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-45667",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-80731",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-35779",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-30781",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-90712",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-28477",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-92071",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-77196",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-38099",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-26239",
+      "type": "merchant",
+      "label": "Travel",
+      "category": "Travel"
+    },
+    {
+      "id": "MRC-70106",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "bee39415",
+      "type": "account",
+      "label": "Account bee39415",
+      "fraud_count": 13,
+      "total_txns": 28,
+      "risk": 35.0
+    },
+    {
+      "id": "MRC-25353",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-23665",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-68401",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-98542",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-38575",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-51437",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-80632",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-29356",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-46983",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-67794",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-21530",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-16460",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-38001",
+      "type": "merchant",
+      "label": "Restaurant",
+      "category": "Restaurant"
+    },
+    {
+      "id": "5e1db0c7",
+      "type": "account",
+      "label": "Account 5e1db0c7",
+      "fraud_count": 13,
+      "total_txns": 30,
+      "risk": 35.0
+    },
+    {
+      "id": "MRC-25359",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-10442",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-53025",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-50881",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-21575",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-65376",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-36678",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-32024",
+      "type": "merchant",
+      "label": "Healthcare",
+      "category": "Healthcare"
+    },
+    {
+      "id": "MRC-36362",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-75932",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-81071",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-96111",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-75194",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "d155160d",
+      "type": "account",
+      "label": "Account d155160d",
+      "fraud_count": 12,
+      "total_txns": 33,
+      "risk": 35.0
+    },
+    {
+      "id": "MRC-88612",
+      "type": "merchant",
+      "label": "Gas Station",
+      "category": "Gas Station"
+    },
+    {
+      "id": "MRC-53868",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-42832",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-35009",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-95686",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-76003",
+      "type": "merchant",
+      "label": "Healthcare",
+      "category": "Healthcare"
+    },
+    {
+      "id": "MRC-60796",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-15726",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-85473",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-24761",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-14050",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-68626",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "6a10e11d",
+      "type": "account",
+      "label": "Account 6a10e11d",
+      "fraud_count": 12,
+      "total_txns": 31,
+      "risk": 35.0
+    },
+    {
+      "id": "MRC-98301",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-28066",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-87092",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-94952",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-55668",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-69143",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-77940",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-83466",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-81609",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-15235",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-51638",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "68aa4347",
+      "type": "account",
+      "label": "Account 68aa4347",
+      "fraud_count": 12,
+      "total_txns": 31,
+      "risk": 45.0
+    },
+    {
+      "id": "MRC-42519",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-40623",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-29053",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-52764",
+      "type": "merchant",
+      "label": "Healthcare",
+      "category": "Healthcare"
+    },
+    {
+      "id": "MRC-66267",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-67795",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-74613",
+      "type": "merchant",
+      "label": "Entertainment",
+      "category": "Entertainment"
+    },
+    {
+      "id": "MRC-95271",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-35443",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-64754",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-47405",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-42257",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "dbecf20a",
+      "type": "account",
+      "label": "Account dbecf20a",
+      "fraud_count": 12,
+      "total_txns": 28,
+      "risk": 35.0
+    },
+    {
+      "id": "MRC-40169",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-26816",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-15845",
+      "type": "merchant",
+      "label": "Gas Station",
+      "category": "Gas Station"
+    },
+    {
+      "id": "MRC-44320",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-35238",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-99665",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-27020",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-21383",
+      "type": "merchant",
+      "label": "Restaurant",
+      "category": "Restaurant"
+    },
+    {
+      "id": "MRC-93880",
+      "type": "merchant",
+      "label": "Restaurant",
+      "category": "Restaurant"
+    },
+    {
+      "id": "MRC-85139",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-31434",
+      "type": "merchant",
+      "label": "Gas Station",
+      "category": "Gas Station"
+    },
+    {
+      "id": "MRC-32592",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "0753c527",
+      "type": "account",
+      "label": "Account 0753c527",
+      "fraud_count": 12,
+      "total_txns": 27,
+      "risk": 45.0
+    },
+    {
+      "id": "MRC-78710",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-70713",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-15257",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-15479",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-38201",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-14707",
+      "type": "merchant",
+      "label": "Travel",
+      "category": "Travel"
+    },
+    {
+      "id": "MRC-91683",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-59621",
+      "type": "merchant",
+      "label": "Restaurant",
+      "category": "Restaurant"
+    },
+    {
+      "id": "MRC-19906",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-56058",
+      "type": "merchant",
+      "label": "Healthcare",
+      "category": "Healthcare"
+    },
+    {
+      "id": "MRC-57839",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-35907",
+      "type": "merchant",
+      "label": "Gas Station",
+      "category": "Gas Station"
+    },
+    {
+      "id": "217072da",
+      "type": "account",
+      "label": "Account 217072da",
+      "fraud_count": 11,
+      "total_txns": 31,
+      "risk": 50.0
+    },
+    {
+      "id": "MRC-36447",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-66754",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-97842",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-76829",
+      "type": "merchant",
+      "label": "Grocery",
+      "category": "Grocery"
+    },
+    {
+      "id": "MRC-34075",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-95394",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-66565",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-68339",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-16560",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-93657",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-36544",
+      "type": "merchant",
+      "label": "Grocery",
+      "category": "Grocery"
+    },
+    {
+      "id": "bae774d2",
+      "type": "account",
+      "label": "Account bae774d2",
+      "fraud_count": 11,
+      "total_txns": 23,
+      "risk": 35.0
+    },
+    {
+      "id": "MRC-36150",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-62036",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-98789",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-41606",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-92714",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-94260",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-53177",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-92837",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-83120",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-65658",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-81486",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "1a7ed42e",
+      "type": "account",
+      "label": "Account 1a7ed42e",
+      "fraud_count": 11,
+      "total_txns": 37,
+      "risk": 50.0
+    },
+    {
+      "id": "MRC-39214",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-50965",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-95223",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-53221",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-68941",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-27059",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-91662",
+      "type": "merchant",
+      "label": "Healthcare",
+      "category": "Healthcare"
+    },
+    {
+      "id": "MRC-75453",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-29697",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-85636",
+      "type": "merchant",
+      "label": "ATM Withdrawal",
+      "category": "ATM Withdrawal"
+    },
+    {
+      "id": "MRC-99068",
+      "type": "merchant",
+      "label": "Healthcare",
+      "category": "Healthcare"
+    },
+    {
+      "id": "8006ad25",
+      "type": "account",
+      "label": "Account 8006ad25",
+      "fraud_count": 11,
+      "total_txns": 31,
+      "risk": 35.0
+    },
+    {
+      "id": "MRC-80583",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-27607",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-19599",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-37046",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    },
+    {
+      "id": "MRC-13743",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-73222",
+      "type": "merchant",
+      "label": "Wire Transfer",
+      "category": "Wire Transfer"
+    },
+    {
+      "id": "MRC-54339",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-63571",
+      "type": "merchant",
+      "label": "Gas Station",
+      "category": "Gas Station"
+    },
+    {
+      "id": "MRC-74933",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-64743",
+      "type": "merchant",
+      "label": "Online Retail",
+      "category": "Online Retail"
+    },
+    {
+      "id": "MRC-92913",
+      "type": "merchant",
+      "label": "Electronics",
+      "category": "Electronics"
+    }
+  ],
+  "links": [
+    {
+      "source": "8dec01e2",
+      "target": "MRC-57209",
+      "amount": 1031.43,
+      "txn_id": "TXN-000027",
+      "timestamp": "2025-01-01 04:43:09",
+      "risk_score": 10.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-79577",
+      "amount": 4066.62,
+      "txn_id": "TXN-000122",
+      "timestamp": "2025-01-01 11:22:33",
+      "risk_score": 10.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-91031",
+      "amount": 54.44,
+      "txn_id": "TXN-000263",
+      "timestamp": "2025-01-01 17:32:11",
+      "risk_score": 10.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-10151",
+      "amount": 244.92,
+      "txn_id": "TXN-000656",
+      "timestamp": "2025-01-03 01:39:03",
+      "risk_score": 20.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-99802",
+      "amount": 83.11,
+      "txn_id": "TXN-000965",
+      "timestamp": "2025-01-04 01:14:03",
+      "risk_score": 10.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-33496",
+      "amount": 520.26,
+      "txn_id": "TXN-000989",
+      "timestamp": "2025-01-04 06:31:47",
+      "risk_score": 0.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-31569",
+      "amount": 5633.83,
+      "txn_id": "TXN-001062",
+      "timestamp": "2025-01-04 10:21:04",
+      "risk_score": 40.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-87124",
+      "amount": 6504.86,
+      "txn_id": "TXN-001724",
+      "timestamp": "2025-01-06 08:42:47",
+      "risk_score": 15.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-23258",
+      "amount": 8895.47,
+      "txn_id": "TXN-003639",
+      "timestamp": "2025-01-11 19:40:01",
+      "risk_score": 35.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-82599",
+      "amount": 5546.15,
+      "txn_id": "TXN-004343",
+      "timestamp": "2025-01-14 06:29:33",
+      "risk_score": 5.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-28712",
+      "amount": 10.9,
+      "txn_id": "TXN-004354",
+      "timestamp": "2025-01-14 07:57:34",
+      "risk_score": 35.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-20370",
+      "amount": 67.97,
+      "txn_id": "TXN-004355",
+      "timestamp": "2025-01-14 08:01:45",
+      "risk_score": 35.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-83032",
+      "amount": 593.87,
+      "txn_id": "TXN-005883",
+      "timestamp": "2025-01-18 20:51:24",
+      "risk_score": 0.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-14942",
+      "amount": 5025.28,
+      "txn_id": "TXN-007132",
+      "timestamp": "2025-01-22 13:58:44",
+      "risk_score": 5.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-80522",
+      "amount": 35.98,
+      "txn_id": "TXN-007190",
+      "timestamp": "2025-01-22 16:19:17",
+      "risk_score": 35.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-18159",
+      "amount": 4755.86,
+      "txn_id": "TXN-007341",
+      "timestamp": "2025-01-23 07:31:51",
+      "risk_score": 10.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-75674",
+      "amount": 5081.67,
+      "txn_id": "TXN-007723",
+      "timestamp": "2025-01-24 10:57:40",
+      "risk_score": 5.0
+    },
+    {
+      "source": "8dec01e2",
+      "target": "MRC-77279",
+      "amount": 651.97,
+      "txn_id": "TXN-008513",
+      "timestamp": "2025-01-26 16:52:03",
+      "risk_score": 0.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-15941",
+      "amount": 849.24,
+      "txn_id": "TXN-000001",
+      "timestamp": "2025-01-01 00:06:58",
+      "risk_score": 10.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-85756",
+      "amount": 58.85,
+      "txn_id": "TXN-000320",
+      "timestamp": "2025-01-01 20:23:06",
+      "risk_score": 0.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-75610",
+      "amount": 6782.25,
+      "txn_id": "TXN-000638",
+      "timestamp": "2025-01-02 22:02:35",
+      "risk_score": 15.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-72565",
+      "amount": 690.26,
+      "txn_id": "TXN-000649",
+      "timestamp": "2025-01-03 00:17:35",
+      "risk_score": 45.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-91190",
+      "amount": 3971.09,
+      "txn_id": "TXN-000956",
+      "timestamp": "2025-01-03 23:07:02",
+      "risk_score": 0.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-72210",
+      "amount": 78.85,
+      "txn_id": "TXN-001325",
+      "timestamp": "2025-01-05 06:14:49",
+      "risk_score": 0.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-45884",
+      "amount": 625.09,
+      "txn_id": "TXN-001453",
+      "timestamp": "2025-01-05 11:56:00",
+      "risk_score": 20.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-16653",
+      "amount": 8976.49,
+      "txn_id": "TXN-002252",
+      "timestamp": "2025-01-07 17:28:33",
+      "risk_score": 25.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-68409",
+      "amount": 4742.96,
+      "txn_id": "TXN-002271",
+      "timestamp": "2025-01-07 18:08:02",
+      "risk_score": 45.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-87022",
+      "amount": 523.78,
+      "txn_id": "TXN-002842",
+      "timestamp": "2025-01-09 11:54:22",
+      "risk_score": 0.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-53566",
+      "amount": 78.51,
+      "txn_id": "TXN-003400",
+      "timestamp": "2025-01-11 06:42:48",
+      "risk_score": 0.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-28585",
+      "amount": 5610.55,
+      "txn_id": "TXN-004337",
+      "timestamp": "2025-01-14 05:55:16",
+      "risk_score": 25.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-16233",
+      "amount": 5628.72,
+      "txn_id": "TXN-005748",
+      "timestamp": "2025-01-18 13:43:41",
+      "risk_score": 15.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-66395",
+      "amount": 33.43,
+      "txn_id": "TXN-005934",
+      "timestamp": "2025-01-19 06:35:20",
+      "risk_score": 0.0
+    },
+    {
+      "source": "beb84382",
+      "target": "MRC-25489",
+      "amount": 38.85,
+      "txn_id": "TXN-007936",
+      "timestamp": "2025-01-25 02:31:00",
+      "risk_score": 20.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-14713",
+      "amount": 4214.52,
+      "txn_id": "TXN-000009",
+      "timestamp": "2025-01-01 01:36:37",
+      "risk_score": 15.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-33579",
+      "amount": 7500.95,
+      "txn_id": "TXN-001682",
+      "timestamp": "2025-01-06 05:35:43",
+      "risk_score": 35.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-40326",
+      "amount": 1189.81,
+      "txn_id": "TXN-002724",
+      "timestamp": "2025-01-09 04:39:38",
+      "risk_score": 20.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-53735",
+      "amount": 28.32,
+      "txn_id": "TXN-002816",
+      "timestamp": "2025-01-09 10:53:36",
+      "risk_score": 20.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-67846",
+      "amount": 4948.13,
+      "txn_id": "TXN-003377",
+      "timestamp": "2025-01-10 22:32:19",
+      "risk_score": 35.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-99239",
+      "amount": 1022.48,
+      "txn_id": "TXN-003391",
+      "timestamp": "2025-01-11 04:54:44",
+      "risk_score": 20.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-40546",
+      "amount": 66.01,
+      "txn_id": "TXN-004377",
+      "timestamp": "2025-01-14 08:42:51",
+      "risk_score": 0.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-18188",
+      "amount": 175.62,
+      "txn_id": "TXN-005608",
+      "timestamp": "2025-01-18 06:30:18",
+      "risk_score": 0.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-30239",
+      "amount": 950.53,
+      "txn_id": "TXN-006251",
+      "timestamp": "2025-01-20 01:49:02",
+      "risk_score": 10.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-37766",
+      "amount": 48.11,
+      "txn_id": "TXN-006621",
+      "timestamp": "2025-01-21 05:48:30",
+      "risk_score": 10.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-17344",
+      "amount": 1178.12,
+      "txn_id": "TXN-007633",
+      "timestamp": "2025-01-24 04:54:42",
+      "risk_score": 10.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-99462",
+      "amount": 22.43,
+      "txn_id": "TXN-007769",
+      "timestamp": "2025-01-24 13:11:59",
+      "risk_score": 0.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-69694",
+      "amount": 4544.85,
+      "txn_id": "TXN-009573",
+      "timestamp": "2025-01-29 17:31:24",
+      "risk_score": 15.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-92820",
+      "amount": 168.66,
+      "txn_id": "TXN-009661",
+      "timestamp": "2025-01-30 02:32:04",
+      "risk_score": 20.0
+    },
+    {
+      "source": "1802a977",
+      "target": "MRC-18783",
+      "amount": 1314.93,
+      "txn_id": "TXN-009667",
+      "timestamp": "2025-01-30 04:35:41",
+      "risk_score": 30.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-73471",
+      "amount": 43.57,
+      "txn_id": "TXN-000943",
+      "timestamp": "2025-01-03 21:51:01",
+      "risk_score": 10.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-57852",
+      "amount": 253.64,
+      "txn_id": "TXN-001145",
+      "timestamp": "2025-01-04 14:40:21",
+      "risk_score": 0.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-24321",
+      "amount": 362.47,
+      "txn_id": "TXN-001205",
+      "timestamp": "2025-01-04 16:47:15",
+      "risk_score": 10.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-57445",
+      "amount": 598.13,
+      "txn_id": "TXN-002177",
+      "timestamp": "2025-01-07 14:07:00",
+      "risk_score": 0.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-83842",
+      "amount": 659.5,
+      "txn_id": "TXN-002876",
+      "timestamp": "2025-01-09 13:45:18",
+      "risk_score": 0.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-79015",
+      "amount": 7083.68,
+      "txn_id": "TXN-003402",
+      "timestamp": "2025-01-11 07:01:01",
+      "risk_score": 15.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-45463",
+      "amount": 152.9,
+      "txn_id": "TXN-004647",
+      "timestamp": "2025-01-15 01:33:55",
+      "risk_score": 10.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-27153",
+      "amount": 44.28,
+      "txn_id": "TXN-004823",
+      "timestamp": "2025-01-15 13:55:28",
+      "risk_score": 10.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-79622",
+      "amount": 6961.57,
+      "txn_id": "TXN-005596",
+      "timestamp": "2025-01-18 05:20:18",
+      "risk_score": 25.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-12734",
+      "amount": 678.74,
+      "txn_id": "TXN-008127",
+      "timestamp": "2025-01-25 15:36:07",
+      "risk_score": 10.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-18985",
+      "amount": 1208.99,
+      "txn_id": "TXN-008282",
+      "timestamp": "2025-01-26 02:29:19",
+      "risk_score": 20.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-79419",
+      "amount": 682.59,
+      "txn_id": "TXN-008616",
+      "timestamp": "2025-01-27 03:17:20",
+      "risk_score": 20.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-92307",
+      "amount": 313.71,
+      "txn_id": "TXN-008652",
+      "timestamp": "2025-01-27 07:49:52",
+      "risk_score": 35.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-48585",
+      "amount": 449.19,
+      "txn_id": "TXN-009140",
+      "timestamp": "2025-01-28 15:23:18",
+      "risk_score": 10.0
+    },
+    {
+      "source": "32ad668c",
+      "target": "MRC-82702",
+      "amount": 8176.13,
+      "txn_id": "TXN-009414",
+      "timestamp": "2025-01-29 11:14:12",
+      "risk_score": 60.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-92540",
+      "amount": 424.75,
+      "txn_id": "TXN-000968",
+      "timestamp": "2025-01-04 02:24:59",
+      "risk_score": 20.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-91468",
+      "amount": 265.32,
+      "txn_id": "TXN-001897",
+      "timestamp": "2025-01-06 16:01:00",
+      "risk_score": 0.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-19164",
+      "amount": 2608.71,
+      "txn_id": "TXN-002380",
+      "timestamp": "2025-01-08 06:16:46",
+      "risk_score": 10.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-93003",
+      "amount": 3680.17,
+      "txn_id": "TXN-002866",
+      "timestamp": "2025-01-09 13:10:41",
+      "risk_score": 5.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-84356",
+      "amount": 66.4,
+      "txn_id": "TXN-003553",
+      "timestamp": "2025-01-11 15:38:08",
+      "risk_score": 0.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-65634",
+      "amount": 47.9,
+      "txn_id": "TXN-003973",
+      "timestamp": "2025-01-13 01:18:08",
+      "risk_score": 20.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-44907",
+      "amount": 77.43,
+      "txn_id": "TXN-005629",
+      "timestamp": "2025-01-18 07:48:09",
+      "risk_score": 0.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-46823",
+      "amount": 285.45,
+      "txn_id": "TXN-005991",
+      "timestamp": "2025-01-19 09:49:44",
+      "risk_score": 0.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-41279",
+      "amount": 550.48,
+      "txn_id": "TXN-006147",
+      "timestamp": "2025-01-19 16:07:38",
+      "risk_score": 10.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-11282",
+      "amount": 337.79,
+      "txn_id": "TXN-006250",
+      "timestamp": "2025-01-20 01:40:19",
+      "risk_score": 20.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-42791",
+      "amount": 7357.67,
+      "txn_id": "TXN-008648",
+      "timestamp": "2025-01-27 07:30:22",
+      "risk_score": 25.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-75981",
+      "amount": 556.21,
+      "txn_id": "TXN-008825",
+      "timestamp": "2025-01-27 15:52:39",
+      "risk_score": 10.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-29340",
+      "amount": 656.35,
+      "txn_id": "TXN-008956",
+      "timestamp": "2025-01-28 02:22:58",
+      "risk_score": 20.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-19552",
+      "amount": 6526.1,
+      "txn_id": "TXN-009189",
+      "timestamp": "2025-01-28 17:04:10",
+      "risk_score": 25.0
+    },
+    {
+      "source": "c3bfb5d9",
+      "target": "MRC-26732",
+      "amount": 921.65,
+      "txn_id": "TXN-009288",
+      "timestamp": "2025-01-29 01:56:05",
+      "risk_score": 20.0
+    },
+    {
+      "source": "dd4840c4",
+      "target": "MRC-38065",
+      "amount": 908.72,
+      "txn_id": "TXN-000658",
+      "timestamp": "2025-01-03 01:58:13",
+      "risk_score": 10.0
+    },
+    {
+      "source": "dd4840c4",
+      "target": "MRC-94144",
+      "amount": 404.58,
+      "txn_id": "TXN-001270",
+      "timestamp": "2025-01-04 20:22:20",
+      "risk_score": 0.0
+    },
+    {
+      "source": "dd4840c4",
+      "target": "MRC-41987",
+      "amount": 9560.13,
+      "txn_id": "TXN-003465",
+      "timestamp": "2025-01-11 11:11:15",
+      "risk_score": 25.0
+    },
+    {
+      "source": "dd4840c4",
+      "target": "MRC-62630",
+      "amount": 26.87,
+      "txn_id": "TXN-003978",
+      "timestamp": "2025-01-13 03:21:34",
+      "risk_score": 10.0
+    },
+    {
+      "source": "dd4840c4",
+      "target": "MRC-53940",
+      "amount": 852.44,
+      "txn_id": "TXN-004325",
+      "timestamp": "2025-01-14 03:30:40",
+      "risk_score": 10.0
+    },
+    {
+      "source": "dd4840c4",
+      "target": "MRC-41400",
+      "amount": 3888.94,
+      "txn_id": "TXN-004507",
+      "timestamp": "2025-01-14 14:47:35",
+      "risk_score": 5.0
+    },
+    {
+      "source": "dd4840c4",
+      "target": "MRC-28998",
+      "amount": 504.21,
+      "txn_id": "TXN-004680",
+      "timestamp": "2025-01-15 07:20:46",
+      "risk_score": 0.0
+    },
+    {
+      "source": "dd4840c4",
+      "target": "MRC-73223",
+      "amount": 63.52,
+      "txn_id": "TXN-006598",
+      "timestamp": "2025-01-20 22:06:38",
+      "risk_score": 0.0
+    },
+    {
+      "source": "dd4840c4",
+      "target": "MRC-32174",
+      "amount": 1834.99,
+      "txn_id": "TXN-006610",
+      "timestamp": "2025-01-21 01:00:54",
+      "risk_score": 20.0
+    },
+    {
+      "source": "dd4840c4",
+      "target": "MRC-62772",
+      "amount": 721.73,
+      "txn_id": "TXN-006614",
+      "timestamp": "2025-01-21 02:55:58",
+      "risk_score": 45.0
+    },
+    {
+      "source": "dd4840c4",
+      "target": "MRC-13125",
+      "amount": 767.7,
+      "txn_id": "TXN-007932",
+      "timestamp": "2025-01-25 01:09:18",
+      "risk_score": 30.0
+    },
+    {
+      "source": "dd4840c4",
+      "target": "MRC-92505",
+      "amount": 354.94,
+      "txn_id": "TXN-008279",
+      "timestamp": "2025-01-26 02:00:29",
+      "risk_score": 20.0
+    },
+    {
+      "source": "dd4840c4",
+      "target": "MRC-42262",
+      "amount": 688.5,
+      "txn_id": "TXN-008602",
+      "timestamp": "2025-01-26 22:39:45",
+      "risk_score": 10.0
+    },
+    {
+      "source": "dd4840c4",
+      "target": "MRC-38112",
+      "amount": 402.93,
+      "txn_id": "TXN-009648",
+      "timestamp": "2025-01-29 22:42:04",
+      "risk_score": 0.0
+    },
+    {
+      "source": "1be4986f",
+      "target": "MRC-85296",
+      "amount": 243.88,
+      "txn_id": "TXN-000014",
+      "timestamp": "2025-01-01 02:07:59",
+      "risk_score": 10.0
+    },
+    {
+      "source": "1be4986f",
+      "target": "MRC-66307",
+      "amount": 5356.36,
+      "txn_id": "TXN-000351",
+      "timestamp": "2025-01-02 04:42:39",
+      "risk_score": 25.0
+    },
+    {
+      "source": "1be4986f",
+      "target": "MRC-31894",
+      "amount": 62.25,
+      "txn_id": "TXN-001146",
+      "timestamp": "2025-01-04 14:42:53",
+      "risk_score": 0.0
+    },
+    {
+      "source": "1be4986f",
+      "target": "MRC-75256",
+      "amount": 649.58,
+      "txn_id": "TXN-001999",
+      "timestamp": "2025-01-07 02:54:22",
+      "risk_score": 10.0
+    },
+    {
+      "source": "1be4986f",
+      "target": "MRC-42375",
+      "amount": 1075.97,
+      "txn_id": "TXN-002357",
+      "timestamp": "2025-01-08 01:44:22",
+      "risk_score": 10.0
+    },
+    {
+      "source": "1be4986f",
+      "target": "MRC-25231",
+      "amount": 7865.9,
+      "txn_id": "TXN-003494",
+      "timestamp": "2025-01-11 12:23:22",
+      "risk_score": 25.0
+    },
+    {
+      "source": "1be4986f",
+      "target": "MRC-15256",
+      "amount": 61.98,
+      "txn_id": "TXN-003692",
+      "timestamp": "2025-01-12 06:25:30",
+      "risk_score": 0.0
+    },
+    {
+      "source": "1be4986f",
+      "target": "MRC-35700",
+      "amount": 434.33,
+      "txn_id": "TXN-003694",
+      "timestamp": "2025-01-12 06:36:15",
+      "risk_score": 35.0
+    },
+    {
+      "source": "1be4986f",
+      "target": "MRC-24410",
+      "amount": 58.03,
+      "txn_id": "TXN-003898",
+      "timestamp": "2025-01-12 17:12:27",
+      "risk_score": 10.0
+    },
+    {
+      "source": "1be4986f",
+      "target": "MRC-80313",
+      "amount": 59.96,
+      "txn_id": "TXN-005279",
+      "timestamp": "2025-01-16 21:29:31",
+      "risk_score": 10.0
+    },
+    {
+      "source": "1be4986f",
+      "target": "MRC-74676",
+      "amount": 361.3,
+      "txn_id": "TXN-008223",
+      "timestamp": "2025-01-25 18:56:27",
+      "risk_score": 35.0
+    },
+    {
+      "source": "1be4986f",
+      "target": "MRC-24285",
+      "amount": 906.63,
+      "txn_id": "TXN-008273",
+      "timestamp": "2025-01-26 00:57:36",
+      "risk_score": 10.0
+    },
+    {
+      "source": "1be4986f",
+      "target": "MRC-87350",
+      "amount": 226.0,
+      "txn_id": "TXN-008434",
+      "timestamp": "2025-01-26 13:40:40",
+      "risk_score": 0.0
+    },
+    {
+      "source": "89d67899",
+      "target": "MRC-44334",
+      "amount": 766.82,
+      "txn_id": "TXN-000019",
+      "timestamp": "2025-01-01 03:06:18",
+      "risk_score": 10.0
+    },
+    {
+      "source": "89d67899",
+      "target": "MRC-63592",
+      "amount": 513.33,
+      "txn_id": "TXN-000023",
+      "timestamp": "2025-01-01 04:07:52",
+      "risk_score": 45.0
+    },
+    {
+      "source": "89d67899",
+      "target": "MRC-86328",
+      "amount": 51.17,
+      "txn_id": "TXN-000391",
+      "timestamp": "2025-01-02 09:03:39",
+      "risk_score": 0.0
+    },
+    {
+      "source": "89d67899",
+      "target": "MRC-92093",
+      "amount": 7077.4,
+      "txn_id": "TXN-001670",
+      "timestamp": "2025-01-06 03:43:47",
+      "risk_score": 35.0
+    },
+    {
+      "source": "89d67899",
+      "target": "MRC-87558",
+      "amount": 49.11,
+      "txn_id": "TXN-002375",
+      "timestamp": "2025-01-08 05:37:05",
+      "risk_score": 10.0
+    },
+    {
+      "source": "89d67899",
+      "target": "MRC-12642",
+      "amount": 500.53,
+      "txn_id": "TXN-002725",
+      "timestamp": "2025-01-09 04:42:10",
+      "risk_score": 10.0
+    },
+    {
+      "source": "89d67899",
+      "target": "MRC-90722",
+      "amount": 16.68,
+      "txn_id": "TXN-003981",
+      "timestamp": "2025-01-13 04:28:32",
+      "risk_score": 10.0
+    },
+    {
+      "source": "89d67899",
+      "target": "MRC-86883",
+      "amount": 279.2,
+      "txn_id": "TXN-004358",
+      "timestamp": "2025-01-14 08:11:20",
+      "risk_score": 0.0
+    },
+    {
+      "source": "89d67899",
+      "target": "MRC-59617",
+      "amount": 399.87,
+      "txn_id": "TXN-004832",
+      "timestamp": "2025-01-15 14:23:35",
+      "risk_score": 0.0
+    },
+    {
+      "source": "89d67899",
+      "target": "MRC-45010",
+      "amount": 543.75,
+      "txn_id": "TXN-006607",
+      "timestamp": "2025-01-21 00:02:35",
+      "risk_score": 10.0
+    },
+    {
+      "source": "89d67899",
+      "target": "MRC-11978",
+      "amount": 979.41,
+      "txn_id": "TXN-008951",
+      "timestamp": "2025-01-28 00:35:50",
+      "risk_score": 10.0
+    },
+    {
+      "source": "89d67899",
+      "target": "MRC-50474",
+      "amount": 909.82,
+      "txn_id": "TXN-009664",
+      "timestamp": "2025-01-30 04:07:34",
+      "risk_score": 10.0
+    },
+    {
+      "source": "89d67899",
+      "target": "MRC-77770",
+      "amount": 4003.94,
+      "txn_id": "TXN-009823",
+      "timestamp": "2025-01-30 13:21:31",
+      "risk_score": 35.0
+    },
+    {
+      "source": "34234638",
+      "target": "MRC-41189",
+      "amount": 1145.19,
+      "txn_id": "TXN-000338",
+      "timestamp": "2025-01-02 00:30:35",
+      "risk_score": 30.0
+    },
+    {
+      "source": "34234638",
+      "target": "MRC-97512",
+      "amount": 910.89,
+      "txn_id": "TXN-000648",
+      "timestamp": "2025-01-03 00:02:28",
+      "risk_score": 10.0
+    },
+    {
+      "source": "34234638",
+      "target": "MRC-45667",
+      "amount": 74.93,
+      "txn_id": "TXN-000665",
+      "timestamp": "2025-01-03 04:28:49",
+      "risk_score": 20.0
+    },
+    {
+      "source": "34234638",
+      "target": "MRC-80731",
+      "amount": 56.98,
+      "txn_id": "TXN-001831",
+      "timestamp": "2025-01-06 13:23:10",
+      "risk_score": 35.0
+    },
+    {
+      "source": "34234638",
+      "target": "MRC-35779",
+      "amount": 1009.94,
+      "txn_id": "TXN-003032",
+      "timestamp": "2025-01-09 22:50:39",
+      "risk_score": 0.0
+    },
+    {
+      "source": "34234638",
+      "target": "MRC-30781",
+      "amount": 73.17,
+      "txn_id": "TXN-003801",
+      "timestamp": "2025-01-12 12:49:49",
+      "risk_score": 0.0
+    },
+    {
+      "source": "34234638",
+      "target": "MRC-90712",
+      "amount": 49.94,
+      "txn_id": "TXN-004363",
+      "timestamp": "2025-01-14 08:17:46",
+      "risk_score": 0.0
+    },
+    {
+      "source": "34234638",
+      "target": "MRC-28477",
+      "amount": 69.7,
+      "txn_id": "TXN-004371",
+      "timestamp": "2025-01-14 08:32:48",
+      "risk_score": 35.0
+    },
+    {
+      "source": "34234638",
+      "target": "MRC-92071",
+      "amount": 1137.77,
+      "txn_id": "TXN-005307",
+      "timestamp": "2025-01-17 04:46:03",
+      "risk_score": 10.0
+    },
+    {
+      "source": "34234638",
+      "target": "MRC-77196",
+      "amount": 3977.15,
+      "txn_id": "TXN-007360",
+      "timestamp": "2025-01-23 08:48:27",
+      "risk_score": 5.0
+    },
+    {
+      "source": "34234638",
+      "target": "MRC-38099",
+      "amount": 6980.23,
+      "txn_id": "TXN-007490",
+      "timestamp": "2025-01-23 14:14:40",
+      "risk_score": 45.0
+    },
+    {
+      "source": "34234638",
+      "target": "MRC-26239",
+      "amount": 486.62,
+      "txn_id": "TXN-009369",
+      "timestamp": "2025-01-29 09:54:37",
+      "risk_score": 35.0
+    },
+    {
+      "source": "34234638",
+      "target": "MRC-70106",
+      "amount": 7339.76,
+      "txn_id": "TXN-009499",
+      "timestamp": "2025-01-29 15:11:49",
+      "risk_score": 35.0
+    },
+    {
+      "source": "bee39415",
+      "target": "MRC-25353",
+      "amount": 3803.53,
+      "txn_id": "TXN-000377",
+      "timestamp": "2025-01-02 08:07:00",
+      "risk_score": 5.0
+    },
+    {
+      "source": "bee39415",
+      "target": "MRC-23665",
+      "amount": 55.59,
+      "txn_id": "TXN-000493",
+      "timestamp": "2025-01-02 13:58:40",
+      "risk_score": 10.0
+    },
+    {
+      "source": "bee39415",
+      "target": "MRC-68401",
+      "amount": 40.83,
+      "txn_id": "TXN-001808",
+      "timestamp": "2025-01-06 12:22:15",
+      "risk_score": 0.0
+    },
+    {
+      "source": "bee39415",
+      "target": "MRC-98542",
+      "amount": 684.33,
+      "txn_id": "TXN-004644",
+      "timestamp": "2025-01-15 01:22:46",
+      "risk_score": 20.0
+    },
+    {
+      "source": "bee39415",
+      "target": "MRC-38575",
+      "amount": 28.78,
+      "txn_id": "TXN-005263",
+      "timestamp": "2025-01-16 19:58:36",
+      "risk_score": 35.0
+    },
+    {
+      "source": "bee39415",
+      "target": "MRC-51437",
+      "amount": 528.64,
+      "txn_id": "TXN-005590",
+      "timestamp": "2025-01-18 04:10:22",
+      "risk_score": 10.0
+    },
+    {
+      "source": "bee39415",
+      "target": "MRC-80632",
+      "amount": 80.23,
+      "txn_id": "TXN-006982",
+      "timestamp": "2025-01-22 06:09:21",
+      "risk_score": 0.0
+    },
+    {
+      "source": "bee39415",
+      "target": "MRC-29356",
+      "amount": 7712.03,
+      "txn_id": "TXN-007430",
+      "timestamp": "2025-01-23 11:30:57",
+      "risk_score": 25.0
+    },
+    {
+      "source": "bee39415",
+      "target": "MRC-46983",
+      "amount": 86.22,
+      "txn_id": "TXN-007651",
+      "timestamp": "2025-01-24 07:30:13",
+      "risk_score": 0.0
+    },
+    {
+      "source": "bee39415",
+      "target": "MRC-67794",
+      "amount": 3936.07,
+      "txn_id": "TXN-008604",
+      "timestamp": "2025-01-26 22:59:31",
+      "risk_score": 15.0
+    },
+    {
+      "source": "bee39415",
+      "target": "MRC-21530",
+      "amount": 63.6,
+      "txn_id": "TXN-008848",
+      "timestamp": "2025-01-27 16:42:27",
+      "risk_score": 0.0
+    },
+    {
+      "source": "bee39415",
+      "target": "MRC-16460",
+      "amount": 1263.71,
+      "txn_id": "TXN-009299",
+      "timestamp": "2025-01-29 04:18:34",
+      "risk_score": 10.0
+    },
+    {
+      "source": "bee39415",
+      "target": "MRC-38001",
+      "amount": 303.71,
+      "txn_id": "TXN-009645",
+      "timestamp": "2025-01-29 22:12:17",
+      "risk_score": 0.0
+    },
+    {
+      "source": "5e1db0c7",
+      "target": "MRC-25359",
+      "amount": 636.02,
+      "txn_id": "TXN-000523",
+      "timestamp": "2025-01-02 15:27:32",
+      "risk_score": 0.0
+    },
+    {
+      "source": "5e1db0c7",
+      "target": "MRC-10442",
+      "amount": 76.24,
+      "txn_id": "TXN-001475",
+      "timestamp": "2025-01-05 13:12:47",
+      "risk_score": 0.0
+    },
+    {
+      "source": "5e1db0c7",
+      "target": "MRC-53025",
+      "amount": 6694.35,
+      "txn_id": "TXN-002083",
+      "timestamp": "2025-01-07 10:01:55",
+      "risk_score": 25.0
+    },
+    {
+      "source": "5e1db0c7",
+      "target": "MRC-50881",
+      "amount": 44.01,
+      "txn_id": "TXN-002969",
+      "timestamp": "2025-01-09 17:43:31",
+      "risk_score": 20.0
+    },
+    {
+      "source": "5e1db0c7",
+      "target": "MRC-21575",
+      "amount": 72.23,
+      "txn_id": "TXN-003107",
+      "timestamp": "2025-01-10 09:19:47",
+      "risk_score": 0.0
+    },
+    {
+      "source": "5e1db0c7",
+      "target": "MRC-65376",
+      "amount": 76.44,
+      "txn_id": "TXN-004645",
+      "timestamp": "2025-01-15 01:24:25",
+      "risk_score": 10.0
+    },
+    {
+      "source": "5e1db0c7",
+      "target": "MRC-36678",
+      "amount": 504.37,
+      "txn_id": "TXN-004719",
+      "timestamp": "2025-01-15 09:26:57",
+      "risk_score": 0.0
+    },
+    {
+      "source": "5e1db0c7",
+      "target": "MRC-32024",
+      "amount": 779.56,
+      "txn_id": "TXN-005014",
+      "timestamp": "2025-01-16 07:45:37",
+      "risk_score": 0.0
+    },
+    {
+      "source": "5e1db0c7",
+      "target": "MRC-36362",
+      "amount": 4553.0,
+      "txn_id": "TXN-006229",
+      "timestamp": "2025-01-19 20:33:21",
+      "risk_score": 15.0
+    },
+    {
+      "source": "5e1db0c7",
+      "target": "MRC-75932",
+      "amount": 575.99,
+      "txn_id": "TXN-006265",
+      "timestamp": "2025-01-20 04:37:38",
+      "risk_score": 20.0
+    },
+    {
+      "source": "5e1db0c7",
+      "target": "MRC-81071",
+      "amount": 504.23,
+      "txn_id": "TXN-006271",
+      "timestamp": "2025-01-20 06:28:10",
+      "risk_score": 20.0
+    },
+    {
+      "source": "5e1db0c7",
+      "target": "MRC-96111",
+      "amount": 1319.47,
+      "txn_id": "TXN-008275",
+      "timestamp": "2025-01-26 01:34:30",
+      "risk_score": 10.0
+    },
+    {
+      "source": "5e1db0c7",
+      "target": "MRC-75194",
+      "amount": 842.44,
+      "txn_id": "TXN-009294",
+      "timestamp": "2025-01-29 03:22:33",
+      "risk_score": 10.0
+    },
+    {
+      "source": "d155160d",
+      "target": "MRC-88612",
+      "amount": 436.89,
+      "txn_id": "TXN-000197",
+      "timestamp": "2025-01-01 15:11:40",
+      "risk_score": 10.0
+    },
+    {
+      "source": "d155160d",
+      "target": "MRC-53868",
+      "amount": 62.59,
+      "txn_id": "TXN-001320",
+      "timestamp": "2025-01-05 05:23:40",
+      "risk_score": 10.0
+    },
+    {
+      "source": "d155160d",
+      "target": "MRC-42832",
+      "amount": 72.7,
+      "txn_id": "TXN-001565",
+      "timestamp": "2025-01-05 17:09:17",
+      "risk_score": 0.0
+    },
+    {
+      "source": "d155160d",
+      "target": "MRC-35009",
+      "amount": 5374.99,
+      "txn_id": "TXN-002699",
+      "timestamp": "2025-01-08 22:23:23",
+      "risk_score": 25.0
+    },
+    {
+      "source": "d155160d",
+      "target": "MRC-95686",
+      "amount": 506.21,
+      "txn_id": "TXN-004319",
+      "timestamp": "2025-01-13 22:04:30",
+      "risk_score": 10.0
+    },
+    {
+      "source": "d155160d",
+      "target": "MRC-76003",
+      "amount": 292.7,
+      "txn_id": "TXN-004349",
+      "timestamp": "2025-01-14 06:50:32",
+      "risk_score": 10.0
+    },
+    {
+      "source": "d155160d",
+      "target": "MRC-60796",
+      "amount": 3445.67,
+      "txn_id": "TXN-004454",
+      "timestamp": "2025-01-14 12:07:55",
+      "risk_score": 25.0
+    },
+    {
+      "source": "d155160d",
+      "target": "MRC-15726",
+      "amount": 134.54,
+      "txn_id": "TXN-005295",
+      "timestamp": "2025-01-17 01:14:46",
+      "risk_score": 10.0
+    },
+    {
+      "source": "d155160d",
+      "target": "MRC-85473",
+      "amount": 555.25,
+      "txn_id": "TXN-006943",
+      "timestamp": "2025-01-21 21:45:19",
+      "risk_score": 0.0
+    },
+    {
+      "source": "d155160d",
+      "target": "MRC-24761",
+      "amount": 922.01,
+      "txn_id": "TXN-008620",
+      "timestamp": "2025-01-27 04:53:33",
+      "risk_score": 20.0
+    },
+    {
+      "source": "d155160d",
+      "target": "MRC-14050",
+      "amount": 836.36,
+      "txn_id": "TXN-009287",
+      "timestamp": "2025-01-29 01:17:41",
+      "risk_score": 10.0
+    },
+    {
+      "source": "d155160d",
+      "target": "MRC-68626",
+      "amount": 402.8,
+      "txn_id": "TXN-009301",
+      "timestamp": "2025-01-29 04:28:22",
+      "risk_score": 30.0
+    },
+    {
+      "source": "6a10e11d",
+      "target": "MRC-98301",
+      "amount": 1102.83,
+      "txn_id": "TXN-000348",
+      "timestamp": "2025-01-02 03:23:07",
+      "risk_score": 10.0
+    },
+    {
+      "source": "6a10e11d",
+      "target": "MRC-28066",
+      "amount": 5933.91,
+      "txn_id": "TXN-000668",
+      "timestamp": "2025-01-03 05:47:56",
+      "risk_score": 35.0
+    },
+    {
+      "source": "6a10e11d",
+      "target": "MRC-87092",
+      "amount": 312.31,
+      "txn_id": "TXN-001511",
+      "timestamp": "2025-01-05 14:57:35",
+      "risk_score": 0.0
+    },
+    {
+      "source": "6a10e11d",
+      "target": "MRC-94952",
+      "amount": 532.02,
+      "txn_id": "TXN-003373",
+      "timestamp": "2025-01-10 21:30:13",
+      "risk_score": 0.0
+    },
+    {
+      "source": "6a10e11d",
+      "target": "MRC-62630",
+      "amount": 430.24,
+      "txn_id": "TXN-003698",
+      "timestamp": "2025-01-12 07:04:07",
+      "risk_score": 0.0
+    },
+    {
+      "source": "6a10e11d",
+      "target": "MRC-55668",
+      "amount": 1204.13,
+      "txn_id": "TXN-005301",
+      "timestamp": "2025-01-17 03:13:01",
+      "risk_score": 10.0
+    },
+    {
+      "source": "6a10e11d",
+      "target": "MRC-69143",
+      "amount": 471.27,
+      "txn_id": "TXN-005630",
+      "timestamp": "2025-01-18 08:00:07",
+      "risk_score": 0.0
+    },
+    {
+      "source": "6a10e11d",
+      "target": "MRC-77940",
+      "amount": 1131.39,
+      "txn_id": "TXN-006195",
+      "timestamp": "2025-01-19 18:21:10",
+      "risk_score": 0.0
+    },
+    {
+      "source": "6a10e11d",
+      "target": "MRC-83466",
+      "amount": 5826.96,
+      "txn_id": "TXN-006372",
+      "timestamp": "2025-01-20 11:59:32",
+      "risk_score": 25.0
+    },
+    {
+      "source": "6a10e11d",
+      "target": "MRC-81609",
+      "amount": 60.49,
+      "txn_id": "TXN-006520",
+      "timestamp": "2025-01-20 17:14:18",
+      "risk_score": 10.0
+    },
+    {
+      "source": "6a10e11d",
+      "target": "MRC-15235",
+      "amount": 4442.51,
+      "txn_id": "TXN-008902",
+      "timestamp": "2025-01-27 19:11:51",
+      "risk_score": 15.0
+    },
+    {
+      "source": "6a10e11d",
+      "target": "MRC-51638",
+      "amount": 1104.68,
+      "txn_id": "TXN-009286",
+      "timestamp": "2025-01-29 01:05:51",
+      "risk_score": 10.0
+    },
+    {
+      "source": "68aa4347",
+      "target": "MRC-42519",
+      "amount": 559.2,
+      "txn_id": "TXN-000778",
+      "timestamp": "2025-01-03 12:27:25",
+      "risk_score": 0.0
+    },
+    {
+      "source": "68aa4347",
+      "target": "MRC-40623",
+      "amount": 494.72,
+      "txn_id": "TXN-001005",
+      "timestamp": "2025-01-04 07:50:12",
+      "risk_score": 0.0
+    },
+    {
+      "source": "68aa4347",
+      "target": "MRC-29053",
+      "amount": 82.37,
+      "txn_id": "TXN-001132",
+      "timestamp": "2025-01-04 14:06:40",
+      "risk_score": 10.0
+    },
+    {
+      "source": "68aa4347",
+      "target": "MRC-52764",
+      "amount": 747.68,
+      "txn_id": "TXN-001690",
+      "timestamp": "2025-01-06 06:35:35",
+      "risk_score": 0.0
+    },
+    {
+      "source": "68aa4347",
+      "target": "MRC-66267",
+      "amount": 5290.73,
+      "txn_id": "TXN-004066",
+      "timestamp": "2025-01-13 09:40:15",
+      "risk_score": 25.0
+    },
+    {
+      "source": "68aa4347",
+      "target": "MRC-67795",
+      "amount": 882.41,
+      "txn_id": "TXN-004654",
+      "timestamp": "2025-01-15 02:49:07",
+      "risk_score": 20.0
+    },
+    {
+      "source": "68aa4347",
+      "target": "MRC-74613",
+      "amount": 637.39,
+      "txn_id": "TXN-006240",
+      "timestamp": "2025-01-19 22:40:00",
+      "risk_score": 0.0
+    },
+    {
+      "source": "68aa4347",
+      "target": "MRC-95271",
+      "amount": 6143.99,
+      "txn_id": "TXN-006253",
+      "timestamp": "2025-01-20 02:25:43",
+      "risk_score": 35.0
+    },
+    {
+      "source": "68aa4347",
+      "target": "MRC-35443",
+      "amount": 585.52,
+      "txn_id": "TXN-006259",
+      "timestamp": "2025-01-20 03:27:28",
+      "risk_score": 45.0
+    },
+    {
+      "source": "68aa4347",
+      "target": "MRC-64754",
+      "amount": 23.0,
+      "txn_id": "TXN-006875",
+      "timestamp": "2025-01-21 18:21:40",
+      "risk_score": 10.0
+    },
+    {
+      "source": "68aa4347",
+      "target": "MRC-47405",
+      "amount": 80.58,
+      "txn_id": "TXN-008945",
+      "timestamp": "2025-01-27 22:51:16",
+      "risk_score": 0.0
+    },
+    {
+      "source": "68aa4347",
+      "target": "MRC-42257",
+      "amount": 64.54,
+      "txn_id": "TXN-008960",
+      "timestamp": "2025-01-28 03:39:54",
+      "risk_score": 10.0
+    },
+    {
+      "source": "dbecf20a",
+      "target": "MRC-40169",
+      "amount": 5.0,
+      "txn_id": "TXN-001311",
+      "timestamp": "2025-01-05 03:14:40",
+      "risk_score": 10.0
+    },
+    {
+      "source": "dbecf20a",
+      "target": "MRC-26816",
+      "amount": 5898.94,
+      "txn_id": "TXN-001681",
+      "timestamp": "2025-01-06 05:34:22",
+      "risk_score": 35.0
+    },
+    {
+      "source": "dbecf20a",
+      "target": "MRC-15845",
+      "amount": 293.34,
+      "txn_id": "TXN-002156",
+      "timestamp": "2025-01-07 12:55:47",
+      "risk_score": 0.0
+    },
+    {
+      "source": "dbecf20a",
+      "target": "MRC-44320",
+      "amount": 659.6,
+      "txn_id": "TXN-002423",
+      "timestamp": "2025-01-08 09:07:25",
+      "risk_score": 0.0
+    },
+    {
+      "source": "dbecf20a",
+      "target": "MRC-35238",
+      "amount": 3367.03,
+      "txn_id": "TXN-003480",
+      "timestamp": "2025-01-11 11:46:09",
+      "risk_score": 0.0
+    },
+    {
+      "source": "dbecf20a",
+      "target": "MRC-99665",
+      "amount": 1036.89,
+      "txn_id": "TXN-003675",
+      "timestamp": "2025-01-12 02:31:23",
+      "risk_score": 10.0
+    },
+    {
+      "source": "dbecf20a",
+      "target": "MRC-27020",
+      "amount": 22.75,
+      "txn_id": "TXN-005143",
+      "timestamp": "2025-01-16 13:56:24",
+      "risk_score": 0.0
+    },
+    {
+      "source": "dbecf20a",
+      "target": "MRC-21383",
+      "amount": 606.34,
+      "txn_id": "TXN-005286",
+      "timestamp": "2025-01-16 22:30:12",
+      "risk_score": 10.0
+    },
+    {
+      "source": "dbecf20a",
+      "target": "MRC-93880",
+      "amount": 656.67,
+      "txn_id": "TXN-005395",
+      "timestamp": "2025-01-17 11:44:03",
+      "risk_score": 0.0
+    },
+    {
+      "source": "dbecf20a",
+      "target": "MRC-85139",
+      "amount": 6709.29,
+      "txn_id": "TXN-007601",
+      "timestamp": "2025-01-23 20:33:30",
+      "risk_score": 25.0
+    },
+    {
+      "source": "dbecf20a",
+      "target": "MRC-31434",
+      "amount": 562.62,
+      "txn_id": "TXN-007915",
+      "timestamp": "2025-01-24 20:55:24",
+      "risk_score": 10.0
+    },
+    {
+      "source": "dbecf20a",
+      "target": "MRC-32592",
+      "amount": 714.66,
+      "txn_id": "TXN-008966",
+      "timestamp": "2025-01-28 04:58:10",
+      "risk_score": 10.0
+    },
+    {
+      "source": "0753c527",
+      "target": "MRC-78710",
+      "amount": 3153.77,
+      "txn_id": "TXN-002002",
+      "timestamp": "2025-01-07 03:22:44",
+      "risk_score": 20.0
+    },
+    {
+      "source": "0753c527",
+      "target": "MRC-70713",
+      "amount": 9752.68,
+      "txn_id": "TXN-002018",
+      "timestamp": "2025-01-07 06:47:22",
+      "risk_score": 45.0
+    },
+    {
+      "source": "0753c527",
+      "target": "MRC-15257",
+      "amount": 623.33,
+      "txn_id": "TXN-002363",
+      "timestamp": "2025-01-08 03:04:43",
+      "risk_score": 10.0
+    },
+    {
+      "source": "0753c527",
+      "target": "MRC-15479",
+      "amount": 772.5,
+      "txn_id": "TXN-002501",
+      "timestamp": "2025-01-08 12:29:33",
+      "risk_score": 0.0
+    },
+    {
+      "source": "0753c527",
+      "target": "MRC-38201",
+      "amount": 398.04,
+      "txn_id": "TXN-003975",
+      "timestamp": "2025-01-13 02:32:25",
+      "risk_score": 10.0
+    },
+    {
+      "source": "0753c527",
+      "target": "MRC-14707",
+      "amount": 831.37,
+      "txn_id": "TXN-004630",
+      "timestamp": "2025-01-14 21:57:17",
+      "risk_score": 0.0
+    },
+    {
+      "source": "0753c527",
+      "target": "MRC-91683",
+      "amount": 1032.38,
+      "txn_id": "TXN-005587",
+      "timestamp": "2025-01-18 02:22:16",
+      "risk_score": 10.0
+    },
+    {
+      "source": "0753c527",
+      "target": "MRC-59621",
+      "amount": 5.0,
+      "txn_id": "TXN-005832",
+      "timestamp": "2025-01-18 17:35:06",
+      "risk_score": 10.0
+    },
+    {
+      "source": "0753c527",
+      "target": "MRC-19906",
+      "amount": 513.24,
+      "txn_id": "TXN-006090",
+      "timestamp": "2025-01-19 14:04:18",
+      "risk_score": 0.0
+    },
+    {
+      "source": "0753c527",
+      "target": "MRC-56058",
+      "amount": 618.78,
+      "txn_id": "TXN-008838",
+      "timestamp": "2025-01-27 16:29:52",
+      "risk_score": 10.0
+    },
+    {
+      "source": "0753c527",
+      "target": "MRC-57839",
+      "amount": 784.13,
+      "txn_id": "TXN-008950",
+      "timestamp": "2025-01-28 00:29:37",
+      "risk_score": 10.0
+    },
+    {
+      "source": "0753c527",
+      "target": "MRC-35907",
+      "amount": 641.66,
+      "txn_id": "TXN-009706",
+      "timestamp": "2025-01-30 08:18:39",
+      "risk_score": 0.0
+    },
+    {
+      "source": "217072da",
+      "target": "MRC-36447",
+      "amount": 42.49,
+      "txn_id": "TXN-000004",
+      "timestamp": "2025-01-01 00:20:50",
+      "risk_score": 10.0
+    },
+    {
+      "source": "217072da",
+      "target": "MRC-66754",
+      "amount": 21.28,
+      "txn_id": "TXN-001293",
+      "timestamp": "2025-01-04 23:35:27",
+      "risk_score": 35.0
+    },
+    {
+      "source": "217072da",
+      "target": "MRC-97842",
+      "amount": 7143.51,
+      "txn_id": "TXN-001835",
+      "timestamp": "2025-01-06 13:33:13",
+      "risk_score": 25.0
+    },
+    {
+      "source": "217072da",
+      "target": "MRC-76829",
+      "amount": 954.55,
+      "txn_id": "TXN-003608",
+      "timestamp": "2025-01-11 18:14:54",
+      "risk_score": 10.0
+    },
+    {
+      "source": "217072da",
+      "target": "MRC-34075",
+      "amount": 839.95,
+      "txn_id": "TXN-003967",
+      "timestamp": "2025-01-13 00:21:13",
+      "risk_score": 10.0
+    },
+    {
+      "source": "217072da",
+      "target": "MRC-95394",
+      "amount": 55.43,
+      "txn_id": "TXN-004122",
+      "timestamp": "2025-01-13 12:07:07",
+      "risk_score": 10.0
+    },
+    {
+      "source": "217072da",
+      "target": "MRC-66565",
+      "amount": 1219.73,
+      "txn_id": "TXN-005592",
+      "timestamp": "2025-01-18 04:21:05",
+      "risk_score": 10.0
+    },
+    {
+      "source": "217072da",
+      "target": "MRC-68339",
+      "amount": 49.37,
+      "txn_id": "TXN-007661",
+      "timestamp": "2025-01-24 08:03:28",
+      "risk_score": 0.0
+    },
+    {
+      "source": "217072da",
+      "target": "MRC-16560",
+      "amount": 6762.93,
+      "txn_id": "TXN-007718",
+      "timestamp": "2025-01-24 10:41:33",
+      "risk_score": 50.0
+    },
+    {
+      "source": "217072da",
+      "target": "MRC-93657",
+      "amount": 6687.2,
+      "txn_id": "TXN-009665",
+      "timestamp": "2025-01-30 04:23:03",
+      "risk_score": 25.0
+    },
+    {
+      "source": "217072da",
+      "target": "MRC-36544",
+      "amount": 785.39,
+      "txn_id": "TXN-009978",
+      "timestamp": "2025-01-30 21:14:03",
+      "risk_score": 0.0
+    },
+    {
+      "source": "bae774d2",
+      "target": "MRC-36150",
+      "amount": 60.04,
+      "txn_id": "TXN-000008",
+      "timestamp": "2025-01-01 01:30:42",
+      "risk_score": 10.0
+    },
+    {
+      "source": "bae774d2",
+      "target": "MRC-62036",
+      "amount": 6676.58,
+      "txn_id": "TXN-000355",
+      "timestamp": "2025-01-02 05:25:01",
+      "risk_score": 25.0
+    },
+    {
+      "source": "bae774d2",
+      "target": "MRC-98789",
+      "amount": 29.39,
+      "txn_id": "TXN-000518",
+      "timestamp": "2025-01-02 15:20:13",
+      "risk_score": 10.0
+    },
+    {
+      "source": "bae774d2",
+      "target": "MRC-41606",
+      "amount": 345.41,
+      "txn_id": "TXN-000963",
+      "timestamp": "2025-01-04 00:10:46",
+      "risk_score": 10.0
+    },
+    {
+      "source": "bae774d2",
+      "target": "MRC-92714",
+      "amount": 877.33,
+      "txn_id": "TXN-002364",
+      "timestamp": "2025-01-08 03:15:53",
+      "risk_score": 10.0
+    },
+    {
+      "source": "bae774d2",
+      "target": "MRC-94260",
+      "amount": 4791.22,
+      "txn_id": "TXN-003635",
+      "timestamp": "2025-01-11 19:35:07",
+      "risk_score": 5.0
+    },
+    {
+      "source": "bae774d2",
+      "target": "MRC-53177",
+      "amount": 646.25,
+      "txn_id": "TXN-007226",
+      "timestamp": "2025-01-22 17:39:43",
+      "risk_score": 10.0
+    },
+    {
+      "source": "bae774d2",
+      "target": "MRC-92837",
+      "amount": 559.71,
+      "txn_id": "TXN-007276",
+      "timestamp": "2025-01-22 19:48:49",
+      "risk_score": 20.0
+    },
+    {
+      "source": "bae774d2",
+      "target": "MRC-83120",
+      "amount": 6760.09,
+      "txn_id": "TXN-007969",
+      "timestamp": "2025-01-25 08:06:13",
+      "risk_score": 15.0
+    },
+    {
+      "source": "bae774d2",
+      "target": "MRC-65658",
+      "amount": 56.84,
+      "txn_id": "TXN-008140",
+      "timestamp": "2025-01-25 15:56:22",
+      "risk_score": 10.0
+    },
+    {
+      "source": "bae774d2",
+      "target": "MRC-81486",
+      "amount": 6490.19,
+      "txn_id": "TXN-008278",
+      "timestamp": "2025-01-26 01:48:39",
+      "risk_score": 35.0
+    },
+    {
+      "source": "1a7ed42e",
+      "target": "MRC-39214",
+      "amount": 6078.99,
+      "txn_id": "TXN-000060",
+      "timestamp": "2025-01-01 08:13:10",
+      "risk_score": 15.0
+    },
+    {
+      "source": "1a7ed42e",
+      "target": "MRC-50965",
+      "amount": 5969.86,
+      "txn_id": "TXN-000176",
+      "timestamp": "2025-01-01 14:27:10",
+      "risk_score": 50.0
+    },
+    {
+      "source": "1a7ed42e",
+      "target": "MRC-95223",
+      "amount": 28.83,
+      "txn_id": "TXN-002409",
+      "timestamp": "2025-01-08 08:19:24",
+      "risk_score": 0.0
+    },
+    {
+      "source": "1a7ed42e",
+      "target": "MRC-53221",
+      "amount": 9530.23,
+      "txn_id": "TXN-003392",
+      "timestamp": "2025-01-11 05:13:17",
+      "risk_score": 35.0
+    },
+    {
+      "source": "1a7ed42e",
+      "target": "MRC-68941",
+      "amount": 688.66,
+      "txn_id": "TXN-004650",
+      "timestamp": "2025-01-15 02:10:13",
+      "risk_score": 20.0
+    },
+    {
+      "source": "1a7ed42e",
+      "target": "MRC-27059",
+      "amount": 420.46,
+      "txn_id": "TXN-004817",
+      "timestamp": "2025-01-15 13:49:02",
+      "risk_score": 10.0
+    },
+    {
+      "source": "1a7ed42e",
+      "target": "MRC-91662",
+      "amount": 418.43,
+      "txn_id": "TXN-005098",
+      "timestamp": "2025-01-16 11:49:34",
+      "risk_score": 0.0
+    },
+    {
+      "source": "1a7ed42e",
+      "target": "MRC-75453",
+      "amount": 1137.56,
+      "txn_id": "TXN-006957",
+      "timestamp": "2025-01-22 01:24:39",
+      "risk_score": 10.0
+    },
+    {
+      "source": "1a7ed42e",
+      "target": "MRC-29697",
+      "amount": 1255.73,
+      "txn_id": "TXN-007632",
+      "timestamp": "2025-01-24 03:35:50",
+      "risk_score": 10.0
+    },
+    {
+      "source": "1a7ed42e",
+      "target": "MRC-85636",
+      "amount": 903.08,
+      "txn_id": "TXN-008289",
+      "timestamp": "2025-01-26 04:14:32",
+      "risk_score": 20.0
+    },
+    {
+      "source": "1a7ed42e",
+      "target": "MRC-99068",
+      "amount": 245.92,
+      "txn_id": "TXN-008698",
+      "timestamp": "2025-01-27 10:13:04",
+      "risk_score": 0.0
+    },
+    {
+      "source": "8006ad25",
+      "target": "MRC-80583",
+      "amount": 89.05,
+      "txn_id": "TXN-000625",
+      "timestamp": "2025-01-02 20:30:36",
+      "risk_score": 0.0
+    },
+    {
+      "source": "8006ad25",
+      "target": "MRC-27607",
+      "amount": 641.49,
+      "txn_id": "TXN-001300",
+      "timestamp": "2025-01-05 00:52:29",
+      "risk_score": 10.0
+    },
+    {
+      "source": "8006ad25",
+      "target": "MRC-19599",
+      "amount": 4845.47,
+      "txn_id": "TXN-005214",
+      "timestamp": "2025-01-16 17:13:22",
+      "risk_score": 25.0
+    },
+    {
+      "source": "8006ad25",
+      "target": "MRC-37046",
+      "amount": 795.75,
+      "txn_id": "TXN-005708",
+      "timestamp": "2025-01-18 11:33:28",
+      "risk_score": 0.0
+    },
+    {
+      "source": "8006ad25",
+      "target": "MRC-13743",
+      "amount": 2693.86,
+      "txn_id": "TXN-006101",
+      "timestamp": "2025-01-19 14:22:59",
+      "risk_score": 0.0
+    },
+    {
+      "source": "8006ad25",
+      "target": "MRC-73222",
+      "amount": 5260.84,
+      "txn_id": "TXN-006885",
+      "timestamp": "2025-01-21 18:33:23",
+      "risk_score": 15.0
+    },
+    {
+      "source": "8006ad25",
+      "target": "MRC-54339",
+      "amount": 686.65,
+      "txn_id": "TXN-007065",
+      "timestamp": "2025-01-22 10:46:18",
+      "risk_score": 10.0
+    },
+    {
+      "source": "8006ad25",
+      "target": "MRC-63571",
+      "amount": 869.49,
+      "txn_id": "TXN-008090",
+      "timestamp": "2025-01-25 13:59:45",
+      "risk_score": 0.0
+    },
+    {
+      "source": "8006ad25",
+      "target": "MRC-74933",
+      "amount": 52.78,
+      "txn_id": "TXN-009259",
+      "timestamp": "2025-01-28 21:08:06",
+      "risk_score": 0.0
+    },
+    {
+      "source": "8006ad25",
+      "target": "MRC-64743",
+      "amount": 72.56,
+      "txn_id": "TXN-009592",
+      "timestamp": "2025-01-29 18:32:30",
+      "risk_score": 10.0
+    },
+    {
+      "source": "8006ad25",
+      "target": "MRC-92913",
+      "amount": 7551.18,
+      "txn_id": "TXN-009649",
+      "timestamp": "2025-01-29 22:50:51",
+      "risk_score": 25.0
+    }
+  ],
+  "total_fraud_accounts": 50,
+  "displayed_accounts": 20
+}
